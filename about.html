@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - About</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Internal CSS for about page -->
+    <style>
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 3rem;
+            align-items: start;
+            margin-top: 2rem;
+        }
+        
+        .about-image {
+            text-align: center;
+        }
+        
+        .about-details h3 {
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .education-item, .interest-item {
+            background: #f8f9fa;
+            padding: 1rem;
+            margin: 1rem 0;
+            border-left: 4px solid #667eea;
+            border-radius: 5px;
+        }
+        
+        @media (max-width: 768px) {
+            .about-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">NIGESH A</div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="achievements.html">Achievements</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="content-section">
+            <h1>About Me</h1>
+            
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="Dance.jpg" 
+                         alt="About Me" style="width: 100%; max-width: 250px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+                </div>
+                
+                <div class="about-details">
+                    <h2>Personal Background</h2>
+                    <p>
+                        I am a motivated student with strong skills in Python, C++, and Data science complemented by a completed Python course on Udemy. Passionate about the intersection of artificial intelligence and sports management, I aspire to leverage AI to create innovative solutions in this field.
+                    </p>
+                    <p>
+                        I thrive in collaborative environments and bring leadership qualities to effectively guide and inspire teams toward achieving goals. With a growth mindset, I am eager to expand my expertise in AI and contribute to impactful projects. My dedication, technical skills, and enthusiasm make me a valuable addition to any forward-thinking organization.
+                    </p>
+                    
+                    <h3>Education</h3>
+                    <div class="education-item">
+                        <h4>JAYCEES MATRIC HR SEC SCHOOL</h4>
+                        <p>Computer Science Grade:89.33%</p>
+                    </div>
+                    <div class="education-item">
+                        <h4>KPR INSTITUTE OF ENGINEERING AND TECHNOLOGY</h4>
+                        <p>B.Tech Artificial Intelligence ad Data science CGPA:7.49</p>
+                    </div>
+                    
+                    <h3>Interests</h3>
+                    <div class="interest-item">
+                        <h4>Artificial Intelligence & Sports Management</h4>
+                        <p>Exploring innovative AI solutions for sports analytics and management</p>
+                    </div>
+                    <div class="interest-item">
+                        <h4>Dance & Sports</h4>
+                        <p>Active in handball and passionate about dance as creative expression</p>
+                    </div>
+                    <div class="interest-item">
+                        <h4>Team Leadership</h4>
+                        <p>Developing leadership skills through various collaborative projects</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 My Portfolio. All rights reserved.</p>
+    </footer>
+</body>
+</html>

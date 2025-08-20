@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Contact</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">NIGESH A</div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="achievements.html">Achievements</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="content-section">
+            <h1>Contact Me</h1>
+            <p style="text-align: center; font-size: 1.1rem; color: #666; margin-bottom: 3rem;">
+                I'd love to hear from you! Whether you have a project in mind, want to collaborate, or just want to say hello, feel free to reach out.
+            </p>
+            
+            <form class="contact-form" action="#" method="POST">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input 
+                        type="text" 
+                        id="name" 
+                        name="name" 
+                        required 
+                        placeholder="Enter your full name"
+                        style="border-color: #ddd;"
+                    >
+                </div>
+                
+                <div class="form-group">
+                    <label for="contact">Contact Number *</label>
+                    <input 
+                        type="tel" 
+                        id="contact" 
+                        name="contact" 
+                        required 
+                        placeholder="Enter your contact number"
+                        pattern="[0-9]{10}"
+                        title="Please enter a valid 10-digit phone number"
+                    >
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input 
+                        type="email" 
+                        id="email" 
+                        name="email" 
+                        required 
+                        placeholder="Enter your email address"
+                    >
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea 
+                        id="message" 
+                        name="message" 
+                        required 
+                        placeholder="Enter your message here..."
+                        rows="6"
+                    ></textarea>
+                </div>
+                
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+            
+            <!-- Inline CSS for additional contact info section -->
+            <div style="margin-top: 3rem; text-align: center; background: #f8f9fa; padding: 2rem; border-radius: 10px;">
+                <h3 style="color: #667eea; margin-bottom: 1rem;">CONTACT ME </h3>
+                <p style="margin-bottom: 0.5rem;"><strong>Email:</strong> adhiniki20@gmail.com</p>
+                <p style="margin-bottom: 0.5rem;"><strong>Phone:</strong> +91 9042812252</p>
+                <p><strong>Location:</strong>Erode, Tamil Nadu, India</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 My Portfolio. All rights reserved.</p>
+    </footer>
+</body>
+</html>
